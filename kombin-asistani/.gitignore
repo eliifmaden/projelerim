@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+dist/
+kombin_web_data/
+*.db

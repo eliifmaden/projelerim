@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projelerim</title>
+<meta name="description" content="Kombin Asistanı ve OBS Akıllı Asistan: canlı sürümler ve kaynak kodları.">
+<meta name="color-scheme" content="light">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:400 17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:#17191c;background:#fff;-webkit-text-size-adjust:100%}
+.ic{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 36px}
+h1{font-size:clamp(36px,8vw,60px);line-height:1.05;font-weight:650;letter-spacing:-.025em}
+header p{margin-top:14px;max-width:52ch;color:#50565e}
+.proje{padding:44px 0 48px}
+.proje .ic{display:grid;gap:28px}
+.kombin{background:#efefed}
+.obs{background:#0c3f76;color:#fff}
+h2{font-size:clamp(27px,5.5vw,38px);line-height:1.15;font-weight:650;letter-spacing:-.015em}
+.metin p{margin-top:14px;max-width:58ch}
+.metin ul{margin-top:16px;padding-left:20px;max-width:58ch}
+.metin li{margin-top:6px}
+.teknik{font-size:15px;opacity:.82}
+.dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.dugme{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;border:1.5px solid currentColor;font-weight:600;text-decoration:none;color:inherit}
+.kombin .ana{background:#17191c;border-color:#17191c;color:#fff}
+.obs .ana{background:#fff;border-color:#fff;color:#0c3f76}
+.dugme:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #f2aa0c;outline-offset:3px}
+.not{font-size:15px;opacity:.82}
+img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}
+footer{padding:28px 0 44px;color:#50565e;font-size:15px}
+footer a{color:inherit}
+@media(min-width:900px){
+  header{padding:80px 0 52px}
+  .proje{padding:72px 0}
+  .proje .ic{grid-template-columns:5fr 7fr;gap:52px;align-items:center}
+}
+</style>
+</head>
+<body>
+<header><div class="ic">
+  <h1>Projelerim</h1>
+  <p>Geliştirdiğim iki web uygulaması. İkisi de yayında, doğrudan telefonunuzdan deneyebilirsiniz.</p>
+</div></header>
+
+<main>
+<section class="proje kombin"><div class="ic">
+  <div class="metin">
+    <h2>Kombin Asistanı</h2>
+    <p>Dolabınızdaki kıyafetlerden güne uygun kombin öneren web uygulaması.</p>
+    <ul>
+      <li>Kıyafet fotoğrafından tür, desen ve renk tahmini (Fashion-CLIP, tarayıcıda çalışır)</li>
+      <li>Hava durumuna, takvime ve stile göre puanlanan öneriler</li>
+      <li>Beğenilerden öğrenen kişisel tercih modeli</li>
+    </ul>
+    <p class="teknik">Python, FastAPI, JavaScript, ONNX, Supabase, Render</p>
+    <div class="dugmeler">
+      <a class="dugme ana" href="https://kombin-asistani.onrender.com/">Uygulamayı aç</a>
+      <a class="dugme" href="https://github.com/eliifmaden/projelerim/tree/main/kombin-asistani">Kaynak kod</a>
+    </div>
+    <p class="not">Ücretsiz sunucuda çalıştığı için ilk açılış 1 dakika sürebilir. Kullanmak için e-postayla hesap açılır.</p>
+  </div>
+  <img src="gorseller/kombin.jpg" width="1280" height="800" alt="Kombin Asistanı uygulamasının örnek kıyafetlerle ekran görüntüsü">
+</div></section>
+
+<section class="proje obs"><div class="ic">
+  <div class="metin">
+    <h2>OBS Akıllı Asistan</h2>
+    <p>Ders, not, sınav ve belge işlemlerini tek ekranda toplayan, Türkçe soruları yanıtlayan sohbet asistanlı öğrenci bilgi sistemi örneği.</p>
+    <ul>
+      <li>“Finalden kaç almalıyım?” gibi günlük dille sorulan soruları anlar</li>
+      <li>Belge talebi, randevu, yemek rezervasyonu ve ders seçimi</li>
+      <li>Arayüz, sohbet ve işlemler tek bir AWS Lambda işlevinde çalışır</li>
+    </ul>
+    <p class="teknik">Python, AWS Lambda, DynamoDB ve Amazon Bedrock desteği, JavaScript</p>
+    <div class="dugmeler">
+      <a class="dugme ana" href="https://kvmwzxrapcw6u6vuf2rxeeo2gi0zvbcx.lambda-url.eu-north-1.on.aws/">Uygulamayı aç</a>
+      <a class="dugme" href="https://github.com/eliifmaden/projelerim/tree/main/obs-asistani">Kaynak kod</a>
+    </div>
+    <p class="not">Giriş için herhangi bir numara ve şifre yazın, gerçek şifrenizi kullanmayın. Öğrenci projesidir, üniversitenin resmî sistemi değildir ve örnek verilerle çalışır.</p>
+  </div>
+  <img src="gorseller/obs.jpg" width="1280" height="800" loading="lazy" alt="OBS Akıllı Asistan ana sayfasının örnek öğrenci verileriyle ekran görüntüsü">
+</div></section>
+</main>
+
+<footer><div class="ic"><a href="https://github.com/eliifmaden/projelerim">Tüm kaynak kodları GitHub’da</a></div></footer>
+</body>
+</html>
